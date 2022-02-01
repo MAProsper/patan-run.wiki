@@ -52,7 +52,7 @@ El entorno de Linux puede que te pregunte por unos datos iniciales, estos a cont
 
 # Compartición de ficheros
 El entorno de Windows y Linux no comparten el mismo sistema de ficheros, sin embargo desde un terminal **WSL** puedes acceder y transferir ficheros entre ambos. Tan solo tienes que acceder al directorio `/mnt/` y allí encontrarás todos tus discos de Windows representados como directorios, en minúsculas y sin los dos puntos.
-Si en Windows tu carpeta de usuario estuviera ubicada en `C:\Users\Nombre\`, sustituyendo `Nombre` por tu usuario, en el entorno de Linux estaría ubicada en `/mnt/c/Users/Nombre/`.
+Si en Windows tu carpeta personal estuviera ubicada en `C:\Users\Nombre\`, sustituyendo `Nombre` por tu usuario, en el entorno de Linux estaría ubicada en `/mnt/c/Users/Nombre/`.
 
 # Error de entorno (0x80370102)
 Tu BIOS no tiene habilitado la virtualización por hardware (Intel VT-x / AMD-V), es recomendable que lo actives siguiendo una guía. Si no pudieras, puedes probar lo siguiente.

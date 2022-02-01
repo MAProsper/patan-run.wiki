@@ -1,4 +1,6 @@
 # Subcomandos adicionales
+Ademas de ejecutar proyectos la herramienta pose multitud de subcomandos adiciones.
+
 ## Desinstalación
 ```
 patan-run remove
@@ -39,6 +41,10 @@ Nombre de cuenta para usar en el proxy.
 - Ejemplo: `al386125`
 
 ## `ENV`
-Ruta al fichero de configuracion del shell.
+Ruta al fichero de configuracion del shell, relativa a la raiz del pryecto.
 - Por defecto: `~/.${SHELL}rc`
 - Ejemplo: `~/.bashrc`
+
+## `HIST`
+Ruta al directorio del historial, relativa al directorio personal remoto.
+- Por defecto: `~/.local/state/patan-run`
