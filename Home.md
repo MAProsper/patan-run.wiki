@@ -1,7 +1,6 @@
-# Lanzamiento de trabajos en patan
 El servidor de cálculo para docencia, patan, controla el acceso a un conjunto de nodos de cálculo, sobre los cuales se pueden realizar las pruebas de rendimiento requeridas en los ejercicios de prácticas. Para este fin, el servidor hace uso del gestor de colas **PBS** (Portable Batch System), comúnmente utilizado en el ámbito de la Computación de Altas Prestaciones (High Performance Computing). Seguidamente se describen los pasos a seguir para utilizar este servidor.
 
-## Preparación del entorno local
+# Preparación del entorno local
 1. Comprueba que tienes lo necesario para, al menos, poder ejecutar proyectos genéricos en tu sistema.
 
 | Sistema | Proyecto genérico  | Proyecto gráfico                    |
@@ -21,7 +20,7 @@ bash ./ejecutable alXXXXXX install
 
 4. Reinicia el terminal para terminar la instalación.
 
-## Ejecución de pruebas remotas
+# Ejecución de pruebas remotas
 **Importante**: Si una ejecución no responde, cancélala mediante <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 
 1. Desde un terminal, posiciónate en la raíz del proyecto con el comando `cd`, en este ejemplo sería la carpeta `Proyecto`.
@@ -36,7 +35,7 @@ Proyecto/
 └── target/
 ```
 
-### Proyectos Java
+## Proyectos Java
 2. Mira el fichero donde está declarado el método `main` que quieres ejecutar y junta lo que pone en la línea `package` (si hubiera) con el nombre de la clase para obtener el nombre absoluto de la clase, en este ejemplo sería `paquete.subpaquete.Clase`.
 ```java
 package paquete.subpaquete;
@@ -51,7 +50,7 @@ public class Clase {
 patan-run java nombreAbsoluto argumentos…
 ```
 
-### Proyectos MPI
+## Proyectos MPI
 2. Obtén la ruta relativa del fichero a ejecutar, en este ejemplo sería `./src/main.c`.
 ```
 Proyecto/
@@ -64,9 +63,3 @@ Proyecto/
 ```
 patan-run mpi ruta nodos argumentos…
 ```
-
-# Más información
-- [Historial de ejecuciones](history)
-- [Crear subcomandos](subcommand)
-- [Uso avanzado](advanced)
-- [Guía WSL](wsl)
