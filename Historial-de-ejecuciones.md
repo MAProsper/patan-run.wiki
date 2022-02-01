@@ -1,4 +1,3 @@
-# Historial de ejecuciones
 Toda ejecución que llega al servidor siempre queda registrada para su posterior evaluación por el profesorado.
 
 **Importante**: Eliminar estos ficheros podría acarrear la suspensión de las prácticas.
