@@ -41,7 +41,7 @@ Nombre de cuenta para usar en el proxy.
 - Ejemplo: `al386125`
 
 ## `ENV`
-Ruta al fichero de configuracion del shell, relativa a la raiz del pryecto.
+Ruta al fichero de configuracion del shell, relativa a la raiz del proyecto.
 - Por defecto: `~/.${SHELL}rc`
 - Ejemplo: `~/.bashrc`
 
