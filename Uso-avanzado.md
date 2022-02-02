@@ -22,13 +22,12 @@ patan-run version
 ```
 
 # Modificaciones de comportamiento
-Mediante variables de entorno uno puede moficiar el comportamiento de la herramienta ante ciertos subcomandos.
+Mediante variables de entorno uno puede moficiar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
 
 ## `ID`
 Indentificador de ejecucion, utilizado en el historial.
 - Por defecto: fecha y hora en formato ISO 8601
 - Ejemplo: `2021-01-23-20-30-40`
-- Historial deshabilitado: `0`
 
 ## `TMOUT`
 Tiempo de inactividad en segundos, cuando se supera se pediran de nuevo las credenciales.
