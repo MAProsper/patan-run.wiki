@@ -13,7 +13,7 @@ patan-run ssh [args...]
 
 ## Ayuda con el subcomado
 ```
-./patan-run [java|...]
+patan-run [java|...]
 ```
 
 ## Información de la herramienta actual
@@ -23,7 +23,7 @@ patan-run version
 
 ## Uso sin instalación
 ```
-patan-run alXXXXXX [args...]
+bash ./patan-run alXXXXXX [args...]
 ```
 
 # Modificaciones de comportamiento
