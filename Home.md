@@ -61,5 +61,5 @@ Proyecto/
 
 3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa, el número de nodos y los argumentos (si hubiera) por los tuyos concretos.
 ```
-patan-run mpi ruta nodos argumentos…
+patan-run mpi rutaRelativa nodos argumentos…
 ```
