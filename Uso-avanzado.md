@@ -24,6 +24,8 @@ patan-run version
 # Modificaciones de comportamiento
 Mediante variables de entorno uno puede moficiar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
 
+**Importante**: Todos los valores deberian poder usarse sin codificacion o expansión.
+
 ## `ID`
 Indentificador de ejecucion, utilizado en el historial.
 - Por defecto: fecha y hora en formato ISO 8601
