@@ -23,7 +23,7 @@ patan-run version
 
 ## Uso sin instalación
 ```
-bash ./patan-run alXXXXXX [args...]
+./patan-run alXXXXXX [args...]
 ```
 
 # Modificaciones de comportamiento
