@@ -21,7 +21,7 @@ bash ./ejecutable alXXXXXX install
 4. Reinicia el terminal para terminar la instalación.
 
 # Ejecución de pruebas remotas
-**Importante**: Si una ejecución no responde, cancélala mediante <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+**Importante**: Si una ejecución no responde, cancélala mediante <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 1. Desde un terminal, posiciónate en la raíz del proyecto con el comando `cd`, en este ejemplo sería la carpeta `Proyecto`.
 ```
