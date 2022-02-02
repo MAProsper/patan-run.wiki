@@ -21,6 +21,11 @@ patan-run [java|...]
 patan-run version
 ```
 
+## Uso sin instalación
+```
+patan-run alXXXXXX [args...]
+```
+
 # Modificaciones de comportamiento
 Mediante variables de entorno uno puede modificar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
 
