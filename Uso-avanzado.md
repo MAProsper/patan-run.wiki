@@ -25,6 +25,7 @@ patan-run version
 ```
 bash ./patan-run alXXXXXX [args...]
 ```
+Permiso de ejecucion opcional, si aplicado, `bash` es opcional.
 
 # Modificaciones de comportamiento
 Mediante variables de entorno uno puede modificar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
