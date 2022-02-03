@@ -2,26 +2,32 @@
 Ademas de ejecutar proyectos la herramienta pose multitud de subcomandos adiciones.
 
 ## Desinstalación
+Elimina el programa y cualquier modificacion que haya causado.
 ```
 patan-run remove
 ```
 
 ## Terminal remota
+Abre un terminal remoto en el servidor y transfiere el directorio de trabajo actual.
 ```
 patan-run ssh [args...]
 ```
+Util para depuración o transferencia de ficheros.
 
 ## Ayuda con el subcomado
+Muestra ayuda tanto del comando principal como de subcomandos.
 ```
 patan-run [java|...]
 ```
 
 ## Información de la herramienta actual
+Muestra la fuente, descripción, autores y version de la heramienta.
 ```
 patan-run version
 ```
 
 ## Uso sin instalación
+Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta, sin embargo se ha de proporcionar el usuario cada vez.
 ```
 bash ./patan-run alXXXXXX [args...]
 ```
