@@ -12,7 +12,7 @@ Abre un terminal remoto en el servidor y transfiere el directorio de trabajo act
 ```
 patan-run ssh [args...]
 ```
-Util para depuración o transferencia de ficheros.
+Util para depurar un proyecto o transferir ficheros.
 
 ## Ayuda con el subcomado
 Muestra ayuda tanto del comando principal como de subcomandos.
