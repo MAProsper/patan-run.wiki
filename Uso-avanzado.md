@@ -1,11 +1,12 @@
-# Subcomandos adicionales
-Ademas de ejecutar proyectos la herramienta pose multitud de subcomandos adiciones.
+# Funciones adicionales
+Ademas de ejecutar proyectos la herramienta pose multitud de funciones adiciones.
 
-## Desinstalación
-Elimina el programa y cualquier modificacion que haya causado.
+## Uso sin instalación
+Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta.
 ```
-patan-run remove
+bash ./patan-run alXXXXXX [args...]
 ```
+Cada subcomando debe precederse con el usuario a utilizar; el permiso de ejecución es opcional, si aplicado, `bash` es opcional.
 
 ## Terminal remota
 Abre un terminal remoto en el servidor y transfiere el directorio de trabajo actual.
@@ -26,12 +27,11 @@ Muestra la fuente, descripción, autores y version de la heramienta.
 patan-run version
 ```
 
-## Uso sin instalación
-Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta, sin embargo se ha de proporcionar el usuario cada vez.
+## Desinstalación
+Elimina el programa y cualquier modificacion que haya causado.
 ```
-bash ./patan-run alXXXXXX [args...]
+patan-run remove
 ```
-Permiso de ejecucion opcional, si aplicado, `bash` es opcional.
 
 # Modificaciones de comportamiento
 Mediante variables de entorno uno puede modificar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
