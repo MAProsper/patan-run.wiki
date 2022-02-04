@@ -44,9 +44,9 @@ El entorno de Linux puede que te pregunte por unos datos iniciales, estos a cont
 
 1. Abre la aplicación de **Ubuntu**.
 
-2. Introduce como usuario Linux el mismo usuario que utilizas en Windows, aunque en minúsculas y sin espacios (si los hubiera).
+2. Introduce como usuario de Linux el mismo usuario que utilizas en Windows, aunque en minúsculas y sin espacios (si los hubiera).
 
-3. Introduce como contraseña Linux la misma contraseña que utilizas en Windows.
+3. Introduce como contraseña de Linux la misma contraseña que utilizas en Windows.
 
 4. Introduce de nuevo la misma contraseña para confirmar.
 
