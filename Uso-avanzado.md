@@ -14,7 +14,7 @@ Tansfiere el proyecto y abre un terminal en el sevidor remoto, util para depurac
 patan-run ssh [args...]
 ```
 
-## Ayuda con el subcomado
+## Ayuda de comando y subcomado
 Muestra ayuda tanto del comando principal como de subcomandos.
 ```
 patan-run [java|...]
