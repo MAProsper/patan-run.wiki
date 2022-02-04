@@ -79,5 +79,5 @@ Utilizado durante la instalación y desinstalación.
 
 ### `HIST`: Directorio del historial
 Directorio donde se guardan todos los datos realativos a las ejecuciones.
-- Relativa a: directorio personal remoto
+- Relativo a: directorio personal remoto
 - Por defecto: `~/.local/state/patan-run`
