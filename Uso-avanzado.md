@@ -61,13 +61,13 @@ Utilizado para identificar ejecuciones en el historial.
 - Ejemplo: `2021-01-23-20-30-40`
 
 ### `TMOUT`: Tiempo de inactividad
-Cuando se supera, se piden las credenciales de nuevo.
+Período de gracia despues de la desconexión, cuando se supera se piden las credenciales de nuevo.
 - Escala: segundos
 - Por defecto: `256`
 - Minimo: `1`
 
 ### `PROXY`: Usuario del proxy
-Usuario con el caul identificarse en el proxy antes de hacer la conexion.
+Usuario con el caul identificarse en el proxy antes de conectar con el servidor.
 - Por defecto: `$USER`
 - Ejemplo: `al386125`
 
