@@ -6,10 +6,10 @@ Todas las secciones siempre han de empezar por la siguiente línea:
 ```
 
 Durante todas las secciones siempre se cumplira y ha de mantener lo siguiente:
-- Directorio de trabajo actual: Raíz del proyecto
-- Argumentos del ejecutable: Pasados por el usuario
+- Directorio de trabajo actual: raíz del proyecto
+- Argumentos del ejecutable: pasados por el usuario
 - Comandos de información: `info` y `err` (termina la ejecución)
-- Variable TMP: Directorio temporal de ejecución
+- Variable `TMP`: directorio temporal de ejecución
 
 # Especificación de secciones
 ## `man`: Ayuda del usuario en caso de sintaxis incorrecta
