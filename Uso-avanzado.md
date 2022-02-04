@@ -8,7 +8,7 @@ bash ./patan-run alXXXXXX [args...]
 ```
 Cada subcomando debe precederse con el usuario a utilizar; el permiso de ejecución es opcional, si aplicado, `bash` es opcional.
 
-## Terminal remota
+## Terminal remoto
 Tansfiere el proyecto y abre un terminal en el sevidor remoto, util para depuración.
 ```
 patan-run ssh [args...]
