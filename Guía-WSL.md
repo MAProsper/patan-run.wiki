@@ -31,7 +31,7 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /nores
 
 6. Reinicia el ordenador para que la instalación surta efecto.
 
-7. Ejecuta el siguiente comando para habilitar el uso de máquinas virtuales ligeras para entornos de Linux en su última versión, actualmente la 2.
+7. Ejecuta el siguiente comando para habilitar el uso de máquinas virtuales ligeras para entornos de Linux.
 ```powershell
 wsl --set-default-version 2
 ```
