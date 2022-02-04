@@ -33,7 +33,7 @@ patan-run remove
 ```
 
 # Modificaciones de comportamiento
-Mediante variables de entorno uno puede modificar temporalmente el comportamiento de la herramienta ante ciertos subcomandos.
+Mediante variables de entorno uno puede modificar el comportamiento de la herramienta ante ciertas acciones.
 
 ## Metodo de aplicación
 Los procedimientos mostrados a continuacion se pueden repetir para modificar varios comportameintos simultaneamente.
