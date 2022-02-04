@@ -35,6 +35,8 @@ patan-run remove
 # Modificaciones de comportamiento
 Mediante variables de entorno uno puede modificar el comportamiento de la herramienta ante ciertas acciones.
 
+**Importante**: Revisar la sección de [historial](Historial-de-ejecuciones) antes de realizar cualquier cambio.
+
 ## Metodo de aplicación
 Los procedimientos mostrados a continuacion se pueden repetir para modificar varios comportameintos simultaneamente.
 
