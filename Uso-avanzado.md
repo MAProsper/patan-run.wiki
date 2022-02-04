@@ -67,7 +67,7 @@ Período de gracia despues de la desconexión, cuando se supera se piden las cre
 - Minimo: `1`
 
 ### `PROXY`: Usuario del proxy
-Usuario con el caul identificarse en el proxy antes de conectar con el servidor.
+Usuario con el caul identificarse en el proxy antes de conectar con el servidor remoto.
 - Por defecto: `$USER`
 - Ejemplo: `al386125`
 
