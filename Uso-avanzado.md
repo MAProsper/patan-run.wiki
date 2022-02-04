@@ -62,7 +62,7 @@ Utilizado para identificar ejecuciones en el historial.
 
 ### `TMOUT`: Tiempo de inactividad
 Período de gracia despues de la desconexión, cuando se supera se piden las credenciales de nuevo.
-- Escala: segundos
+- Unidades: segundos
 - Por defecto: `256`
 - Minimo: `1`
 
