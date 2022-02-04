@@ -71,7 +71,7 @@ Usuario con el caul identificarse en el proxy antes de conectar con el servidor 
 - Por defecto: `$USER`
 - Ejemplo: `al386125`
 
-### `ENV`: Fichero de configuracion del shell
+### `ENV`: Fichero de configuración del shell
 Utilizado durante la instalación y desinstalación.
 - Relativo a: raiz del proyecto
 - Por defecto: `~/.${SHELL}rc`
