@@ -55,26 +55,27 @@ alias 'patan-run=VARIABLE=VALOR ...'
 ## Modificaciones disponibles
 **Importante**: Los valores modificados deben poder usarse sin necesidad de condificación o expansión.
 
-### `ID`
-Indentificador de ejecucion, utilizado en el historial.
+### `ID`: Identificador de ejecución
+Utilizado para identificar ejecuciones en el historial.
 - Por defecto: fecha y hora en formato ISO 8601
 - Ejemplo: `2021-01-23-20-30-40`
 
-### `TMOUT`
-Tiempo de inactividad en segundos, cuando se supera se pediran de nuevo las credenciales.
+### `TMOUT`: Tiempo de inactividad
+Cuando se supera, se piden las credenciales de nuevo.
 - Por defecto: `256`
 - Minimo: `1`
+- Escala: segundos
 
-### `PROXY`
-Nombre de cuenta para usar en el proxy.
+### `PROXY`: Usuario del proxy
 - Por defecto: `$USER`
 - Ejemplo: `al386125`
 
-### `ENV`
-Ruta al fichero de configuracion del shell, relativa a la raiz del proyecto, utilizado durante la instalación.
+### `ENV`: Fichero de configuracion del shell
+Utilizado durante la instalación.
 - Por defecto: `~/.${SHELL}rc`
 - Ejemplo: `~/.bashrc`
+- Relativo a: raiz del proyecto
 
-### `HIST`
-Ruta al directorio del historial, relativa al directorio personal remoto.
+### `HIST`: Directorio del historial
 - Por defecto: `~/.local/state/patan-run`
+- Relativa a: directorio personal remoto
