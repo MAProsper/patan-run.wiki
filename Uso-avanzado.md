@@ -51,6 +51,8 @@ alias 'patan-run=VARIABLE=VALOR ...'
 ```
 
 ## Modificaciones disponibles
+**Importante**: Los valores modificados deben poder usarse sin necesitar condificación o expansión.
+
 ### `ID`
 Indentificador de ejecucion, utilizado en el historial.
 - Por defecto: fecha y hora en formato ISO 8601
