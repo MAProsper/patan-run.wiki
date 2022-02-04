@@ -62,20 +62,22 @@ Utilizado para identificar ejecuciones en el historial.
 
 ### `TMOUT`: Tiempo de inactividad
 Cuando se supera, se piden las credenciales de nuevo.
+- Escala: segundos
 - Por defecto: `256`
 - Minimo: `1`
-- Escala: segundos
 
 ### `PROXY`: Usuario del proxy
+Usuario con el caul identificarse en el proxy antes de hacer la conexion.
 - Por defecto: `$USER`
 - Ejemplo: `al386125`
 
 ### `ENV`: Fichero de configuracion del shell
-Utilizado durante la instalación.
+Utilizado durante la instalación y desinstalación.
+- Relativo a: raiz del proyecto
 - Por defecto: `~/.${SHELL}rc`
 - Ejemplo: `~/.bashrc`
-- Relativo a: raiz del proyecto
 
 ### `HIST`: Directorio del historial
-- Por defecto: `~/.local/state/patan-run`
+Directorio donde se guardan todos los datos realativos a las ejecuciones.
 - Relativa a: directorio personal remoto
+- Por defecto: `~/.local/state/patan-run`
