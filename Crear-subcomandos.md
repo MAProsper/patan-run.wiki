@@ -1,4 +1,4 @@
-Todo subcomando siempre se divide en cuatro secciones; se mostrará como ejemplo ilustrativo la implementación del subcomando `mpi`.
+Crear un nuevo subcomando estan sencillo como añadir el codigo pertinente al final del ya existente de la herramienta. Estos siempre se divide en cuatro secciones, a continuación se mostrará como ejemplo ilustrativo la implementación del subcomando `mpi`.
 
 Todas las secciones siempre han de empezar por la siguiente línea:
 ```bash
