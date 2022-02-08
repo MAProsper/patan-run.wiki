@@ -1,5 +1,5 @@
 # Funciones adicionales
-Además de ejecutar proyectos la herramienta posee multitud de funciones adiciones.
+Además de ejecutar proyectos, la herramienta posee multitud de funciones adiciones.
 
 ## Uso sin instalación
 Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta.
