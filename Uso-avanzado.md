@@ -2,7 +2,7 @@
 Además de ejecutar proyectos, la herramienta posee multitud de funciones adicionales.
 
 ## Uso sin instalación
-Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta.
+Permite ejecutar cualquier subcomando sin tener que instalar la herramienta.
 ```
 bash ./patan-run alXXXXXX [args...]
 ```
