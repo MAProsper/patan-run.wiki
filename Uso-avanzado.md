@@ -37,7 +37,7 @@ Usuario con el cual identificarse en el proxy antes de conectarse al servidor re
 - Ejemplo: `al386125`
 
 ## `ENV`: Fichero de configuración del shell
-Utilizado durante la instalación y desinstalación.
+Utilizado durante la instalación y la desinstalación.
 - Relativo a: raíz del proyecto
 - Por defecto: `~/.${SHELL}rc`
 - Ejemplo: `~/.bashrc`
