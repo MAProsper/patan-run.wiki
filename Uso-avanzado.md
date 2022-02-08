@@ -2,7 +2,7 @@ Mediante variables de entorno se puede modificar el comportamiento de la herrami
 
 **Importante**: Revisar la sección de [historial](Historial-de-ejecuciones) antes de realizar cualquier modificación.
 
-# Como modificar variables de entorno
+# Cómo modificar variables de entorno
 Los procedimientos mostrados a continuación se pueden repetir para modificar varios comportamientos simultáneamente.
 
 ## Modificación temporal
