@@ -37,7 +37,7 @@ Mediante variables de entorno uno puede modificar el comportamiento de la herram
 
 **Importante**: Revisar la sección de [historial](Historial-de-ejecuciones) antes de realizar cualquier modificación.
 
-## Método de aplicación
+## Como modificar variables de entorno
 Los procedimientos mostrados a continuación se pueden repetir para modificar varios comportamientos simultáneamente.
 
 ### Modificación temporal
