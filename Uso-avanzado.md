@@ -1,4 +1,4 @@
-Mediante variables de entorno uno puede modificar el comportamiento de la herramienta ante ciertas acciones.
+Mediante variables de entorno se puede modificar el comportamiento de la herramienta ante ciertas acciones.
 
 **Importante**: Revisar la sección de [historial](Historial-de-ejecuciones) antes de realizar cualquier modificación.
 
