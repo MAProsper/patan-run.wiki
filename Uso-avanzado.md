@@ -26,7 +26,7 @@ Utilizado para identificar ejecuciones en el historial.
 - Ejemplo: `2021-01-23-20-30-40`
 
 ## `TMOUT`: Tiempo de inactividad
-Período de gracia después de la desconexión, cuando se supera se piden las credenciales de nuevo.
+Período de gracia después de la desconexión; cuando se supera se piden las credenciales de nuevo.
 - Unidades: segundos
 - Por defecto: `256`
 - Mínimo: `1`
