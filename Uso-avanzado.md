@@ -6,7 +6,7 @@ Mediante variables de entorno se puede modificar el comportamiento de la herrami
 Los procedimientos mostrados a continuación se pueden repetir para modificar varios comportamientos simultáneamente.
 
 ## Modificación temporal
-Ejecuta la herramienta precediendo por la variable que quieras modificar.
+Ejecuta la herramienta precediéndola por la variable que quieras modificar.
 ```
 VARIABLE=VALOR patan-run [args...]
 ```
