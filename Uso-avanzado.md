@@ -18,7 +18,7 @@ alias 'patan-run=VARIABLE=VALOR ...'
 ```
 
 # Modificaciones disponibles
-**Importante**: Los valores modificados deben poder usarse sin necesidad de codificación (`\n`, ` `, ...) o expansión (`$USER`, `~`, ...).
+**Importante**: Los valores modificados deben poder usarse sin necesidad de codificación (`\n`, `\ `, ...) o expansión (`$USER`, `~`, ...).
 
 ## `ID`: Identificador de ejecución
 Utilizado para identificar ejecuciones en el historial.
