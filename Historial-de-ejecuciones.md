@@ -1,6 +1,6 @@
 Toda ejecución que llega al servidor siempre queda registrada para su posterior evaluación.
 
-**Importante**: Cualquier modificación que deje el historial en un estado anormal podría resultar en una suspensión.
+**Importante**: Cualquier modificación que deje el historial en un estado que no permita la corrección se penalizará.
 
 Cada vez que se ejecuta un proyecto, este queda almacenado en `~/.local/state/patan-run/`. Los proyectos están organizados en directorios, los cuales tienen como nombre la fecha y la hora de su ejecución. Este sería un ejemplo después de ejecutar un proyecto Java.
 
