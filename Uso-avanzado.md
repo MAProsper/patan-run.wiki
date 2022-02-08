@@ -6,7 +6,7 @@ Permite ejecutar cualquier subcomando sin necesitar instalar la herramienta.
 ```
 bash ./patan-run alXXXXXX [args...]
 ```
-Cada subcomando debe procederse con el usuario a utilizar; el permiso de ejecución es opcional, si aplicado, `bash` es opcional.
+Cada subcomando debe precederse con el usuario a utilizar; el permiso de ejecución es opcional, si aplicado, `bash` es opcional.
 
 ## Terminal remoto
 Transfiere el proyecto y abre un terminal en el servidor remoto, útil para depuración.
