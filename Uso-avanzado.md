@@ -21,7 +21,7 @@ patan-run [java|...]
 ```
 
 ## Información de la herramienta actual
-Muestra la fuente, descripción, autores y version de la herramienta.
+Muestra la fuente, descripción, autores y versión de la herramienta.
 ```
 patan-run version
 ```
