@@ -10,7 +10,7 @@ El servidor de cálculo para docencia, patan, controla el acceso a un conjunto d
 | Windows | [WSL](https://docs.microsoft.com/es-es/windows/wsl) (ver [guía](Guía-WSL)) | :white_check_mark: (depende de version)                            |
 | Android | [Termux](https://play.google.com/store/apps/details?id=com.termux) | [XServer XSDL](https://play.google.com/store/apps/details?id=x.org.server) |
 
-2. Descarga y guarda el ejecutable en cualquier lugar (en **WSL** puedes usar `wget` seguido de la **URL** para descargarlo). 
+2. Descarga y guarda el ejecutable en cualquier lugar (en **WSL** puedes usar `wget` seguido de la **URL**). 
 <pre><code><a href="https://raw.githubusercontent.com/MAProsper/patan-run/master/patan-run">https://raw.githubusercontent.com/MAProsper/patan-run/master/patan-run</a></code></pre>
 
 3. Instala el ejecutable con el siguiente comando, sustituye la ruta del ejecutable guardado y el usuario por los tuyos concretos.
