@@ -33,7 +33,6 @@ Proceso 0 con n = 123
 Proceso 1 con n = 123
 patan-run: exit code 0
 
-
 qsub: job 12345.patan.act.uji.es completed
 Script done on Mon 01 Feb 2021 10:20:30 AM CEST
 ```
