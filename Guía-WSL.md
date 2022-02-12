@@ -39,7 +39,7 @@ wsl --set-default-version 2
 8. Descarga e instala un entorno de Linux desde la tienda de Microsoft. Puedes usar cualquiera, aunque esta guía está basada en **Ubuntu**.
 <pre><code><a href="https://microsoft.com/store/apps/9nblggh4msv6">https://microsoft.com/store/apps/9nblggh4msv6</a></code></pre>
 
-## Primera ejecución
+# Primera ejecución
 El entorno de Linux puede que te pregunte por unos datos iniciales, estos a continuación son sugerencias. Si quieres, puedes usar otros que te sean fáciles de recordar.
 
 1. Abre la aplicación de **Ubuntu**.
