@@ -1,4 +1,4 @@
-Crear un nuevo subcomando requiere añadir el nuevo código al final del ya existente en la herramienta. Los subcomandos siempre se dividen en cuatro secciones. Se mostrará la implementación del subcomando `mpi` como ejemplo ilustrativo.
+Un subcomando es un añadido de código al final del ya existente en la herramienta. Los subcomandos siempre se dividen en cuatro secciones. Se mostrará la implementación del subcomando `mpi` como ejemplo ilustrativo.
 
 Todas las secciones siempre han de empezar por la siguiente línea:
 ```bash
