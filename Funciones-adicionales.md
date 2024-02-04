@@ -19,14 +19,21 @@ Muestra ayuda tanto del comando principal como de subcomandos.
 patan-run [java|...]
 ```
 
-# Información de la herramienta actual
-Muestra la fuente, descripción, autor y versión de la herramienta.
+# Actualización
+Actualiza el programa
 ```
-patan-run version
+patan-run update
 ```
+MacOS y Android requieren la instalación de `wget`.
 
 # Desinstalación
 Elimina el programa y cualquier modificación que haya causado.
 ```
 patan-run remove
+```
+
+# Información de la herramienta actual
+Muestra la fuente, descripción, autor y versión de la herramienta.
+```
+patan-run version
 ```
