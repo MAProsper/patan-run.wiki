@@ -20,14 +20,14 @@ patan-run [java|...]
 ```
 
 # Actualización
-Actualiza el programa
+Actualiza la herramienta.
 ```
 patan-run update
 ```
 MacOS y Android requieren la instalación de `wget`.
 
 # Desinstalación
-Elimina el programa y cualquier modificación que haya causado.
+Elimina la herramienta y cualquier modificación que haya causado.
 ```
 patan-run remove
 ```
