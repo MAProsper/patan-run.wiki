@@ -20,7 +20,7 @@ Cada vez que se ejecuta un proyecto, este queda almacenado en `~/.local/state/pa
                  └── log
 ```
 
-Además, tanto la entrada como la salida del terminal también quedan almacenados en el fichero `./.patan-run-fecha-hora/log` (relativo al proyecto), sustituyendo `fecha-hora` por las mismas que el proyecto. Este fichero siempre comienza mostrando una línea con los argumentos pasados a la herramienta, seguido de la fecha y hora de inicio, traza del ejecutable, código de salida y la fecha y hora de fin. Este sería un ejemplo después de ejecutar un proyecto MPI.
+Además, tanto la entrada como la salida del terminal también quedan almacenados en el fichero `./.patan-run-fecha-hora/log` (relativo al proyecto), sustituyendo `fecha-hora` por las mismas que el proyecto. Este fichero siempre comienza mostrando una línea con los argumentos pasados a la herramienta, seguido de la fecha y hora de inicio, la traza del ejecutable, el código de salida y la fecha y hora de fin. Este sería un ejemplo después de ejecutar un proyecto MPI.
 
 ```
 patan-run: al386125 mpi src/main.c 2
