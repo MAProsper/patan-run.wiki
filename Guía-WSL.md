@@ -3,6 +3,8 @@
 # Instalación
 Si tienes una instalación de Windows 10 lo suficientemente reciente o una versión posterior puedes utilizar el método sencillo. No pasa nada si lo pruebas y falla, simplemente pasa al método manual.
 
+**Importante**: Los reinicios mencionados son necesarios para que la instalación funcione correctamente.
+
 1. Abre **PowerShell** como Administrador.
 
 ## Método sencillo
