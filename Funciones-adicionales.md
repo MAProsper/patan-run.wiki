@@ -24,7 +24,7 @@ Actualiza la herramienta.
 ```
 patan-run update
 ```
-**MacOS** y **Android** requieren la instalación de `wget` (generalmente preinstalado).
+**MacOS** y **Android** requieren la instalación de `wget` (generalmente preinstalado en otros sistemas).
 
 # Desinstalación
 Elimina la herramienta y cualquier modificación que haya causado.
