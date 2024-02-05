@@ -51,7 +51,7 @@ El entorno de Linux puede que te pregunte por unos datos iniciales, estos a cont
 4. Introduce de nuevo la misma contraseña para confirmar.
 
 # Compartición de ficheros
-El entorno de Windows y Linux no comparten el mismo sistema de ficheros, sin embargo desde un terminal **WSL** puedes acceder y transferir ficheros entre ambos. Tan solo tienes que acceder al directorio `/mnt/` y allí encontrarás todos tus discos de Windows representados como directorios, en minúsculas y sin los dos puntos.
+El entorno de Windows y Linux no comparten el mismo sistema de ficheros, sin embargo desde un terminal **WSL** puedes acceder a los ficheros de ambos. Tan solo tienes que acceder al directorio `/mnt/` y allí encontrarás todos tus discos de Windows representados como directorios, en minúsculas y sin los dos puntos.
 Si en Windows tu carpeta personal estuviera ubicada en `C:\Users\Nombre\`, sustituyendo `Nombre` por tu usuario, en el entorno de Linux estaría ubicada en `/mnt/c/Users/Nombre/`.
 
 # Error de entorno (0x80370102)
