@@ -63,7 +63,7 @@ Tu BIOS no tiene habilitado la virtualización por hardware (Intel VT-x / AMD-V)
 
 2. Ejecuta el siguiente comando para deshabilitar máquinas virtuales ligeras.
 ```powershell
-dism.exe /online /disable-feature /featurename:VirtualMachinePlatform /norestart
+dism.exe /online /disable-feature /featurename:VirtualMachinePlatform /all /norestart
 ```
 
 3. Reinicia el ordenador para que el anterior cambio surta efecto.
