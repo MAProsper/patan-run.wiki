@@ -63,3 +63,19 @@ Proyecto/
 ```
 patan-run mpi rutaRelativa nodos argumentos…
 ```
+
+## Proyectos OMP
+**Importante**: El soporte de proyectos OMP se encuentra en fase experimental.
+
+2. Obtén la ruta relativa del fichero a ejecutar, en este ejemplo sería `./src/main.c`.
+```
+Proyecto/
+├── src/
+│   └── main.c
+└── target/
+```
+
+3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa y los argumentos (si hubiera) por los tuyos concretos.
+```
+patan-run omp rutaRelativa argumentos…
+```
