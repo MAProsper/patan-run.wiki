@@ -1,3 +1,5 @@
+**Importante**: La sección esta incompleta y pendiente de revisión.
+
 El desarrollo de patan-run comenzó a inicios de noviembre del 2020, tras intentar ejecutar manualmente un proyecto en patan por primera vez y no poder terminar a tiempo una practica de laboratorio.
 
 ---
