@@ -79,3 +79,11 @@ Proyecto/
 ```
 patan-run omp rutaRelativa argumentos…
 ```
+
+## Proyectos CUDA
+**Importante**: El soporte de proyectos CUDA se encuentra en fase experimental.
+
+2. Ejecuta el proyecto con el siguiente comando, sustituye los argumentos (si hubiera) por los tuyos concretos.
+```
+patan-run cuda argumentos…
+```
