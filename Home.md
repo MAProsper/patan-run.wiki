@@ -75,9 +75,9 @@ Proyecto/
 └── target/
 ```
 
-3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa y los argumentos (si hubiera) por los tuyos concretos.
+3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa, el número de hilos y los argumentos (si hubiera) por los tuyos concretos.
 ```
-patan-run omp rutaRelativa argumentos…
+patan-run omp rutaRelativa hilos argumentos…
 ```
 
 ## Proyectos CUDA
