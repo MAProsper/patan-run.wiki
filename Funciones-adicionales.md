@@ -26,7 +26,7 @@ patan-run remove
 ```
 
 # Información de la herramienta actual
-Muestra la descripción, fuente, autor, colaboradores y versión de la herramienta.
+Muestra la descripción, fuente, autor, colaboradores, licencia y versión de la herramienta.
 ```
 patan-run version
 ```
