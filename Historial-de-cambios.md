@@ -11,10 +11,10 @@ El procedimiento manual es el siguiente:
 		2. Enviar proyecto: `scp proyecto.tgz alXXXXXX@lynx.uji.es:` (autenticación).
 		3. Conectarse: `ssh alXXXXXX@lynx.uji.es` (autenticación).
 2. Transferir el proyecto a `patan.act.uji.es` y abrir una terminal mediante **SSH**, lo cual incluye:
-		1. Comprimir proyecto:  `tar -vczf proyecto.tgz proyecto/` (si no lo estaba).
-		2. Enviar proyecto: `scp proyecto.tgz alXXXXXX@patan.act.uji.es:` (autenticación).
-		3. Conectarse: `ssh alXXXXXX@patan.act.uji.es` (autenticación).
-		4. Descomprimir proyecto: `tar -vxzf proyecto.tgz`.
+	1. Comprimir proyecto:  `tar -vczf proyecto.tgz proyecto/` (si no lo estaba).
+	2. Enviar proyecto: `scp proyecto.tgz alXXXXXX@patan.act.uji.es:` (autenticación).
+	3. Conectarse: `ssh alXXXXXX@patan.act.uji.es` (autenticación).
+	4. Descomprimir proyecto: `tar -vxzf proyecto.tgz`.
 3. Crear un directorio para la practica con el proyecto y la plantilla relevante, lo cual incluye:
 	1.  Crear una carpeta: `mkdir PracticaXXX`.
 	2. Mover el proyecto: `mv proyecto PracticaXXX/`.
