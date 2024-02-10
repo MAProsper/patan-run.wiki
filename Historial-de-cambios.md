@@ -707,7 +707,7 @@ mpirun -mca 'btl_tcp_if_include' 'eth0' -np "$4" -machinefile "$NODE" "$EXE" "${
 ```
 ---
 
-_Pendiente de generar un historial de cambios para las versiones publicas_
+_Pendiente de generar un historial de cambios para las versiones publicas._
 
 ---
 # Versión 6.0.0
