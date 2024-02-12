@@ -65,8 +65,6 @@ patan-run mpi rutaRelativa nodos argumentos…
 ```
 
 ## Proyectos OMP
-**Importante**: El soporte de proyectos OMP se encuentra en fase experimental.
-
 2. Obtén la ruta relativa del fichero a ejecutar, en este ejemplo sería `./src/main.c`.
 ```
 Proyecto/
@@ -81,8 +79,6 @@ patan-run omp rutaRelativa hilos argumentos…
 ```
 
 ## Proyectos CUDA
-**Importante**: El soporte de proyectos CUDA se encuentra en fase experimental.
-
 2. Obtén la ruta relativa del fichero a ejecutar, en este ejemplo sería `./src/main.cu`.
 ```
 Proyecto/
