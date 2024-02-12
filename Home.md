@@ -83,7 +83,15 @@ patan-run omp rutaRelativa hilos argumentos…
 ## Proyectos CUDA
 **Importante**: El soporte de proyectos CUDA se encuentra en fase experimental.
 
-2. Ejecuta el proyecto con el siguiente comando, sustituye los argumentos (si hubiera) por los tuyos concretos.
+2. Obtén la ruta relativa del fichero a ejecutar, en este ejemplo sería `./src/main.cu`.
 ```
-patan-run cuda argumentos…
+Proyecto/
+├── src/
+│   └── main.cu
+└── target/
+```
+
+3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa y los argumentos (si hubiera) por los tuyos concretos.
+```
+patan-run cuda rutaRelativa argumentos…
 ```
