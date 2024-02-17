@@ -1,14 +1,14 @@
 # Versión 6.0.0
 Características notables:
--	Publicación en repositorio.
--	Herramienta usada en aulas.
--	Documentación extensa.
--	Historial de ejecuciones.
--	Soporte para MacOS y Android.
--	Mejorado el soporte para Windows.
--	Re-ejecuciones sin re-autenticación.
--	Transferencia diferencial de proyectos, debido al historial.
--	Soporte de opciones avanzadas mediante variables de entorno.
+- Publicación en repositorio.
+- Herramienta usada en aulas.
+- Documentación extensa.
+- Historial de ejecuciones.
+- Soporte para MacOS y Android.
+- Mejorado el soporte para Windows.
+- Re-ejecuciones sin re-autenticación.
+- Transferencia diferencial de proyectos, debido al historial.
+- Soporte de opciones avanzadas mediante variables de entorno.
 
 # Versión 7.0.0
 Características notables:
