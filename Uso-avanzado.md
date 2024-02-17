@@ -14,7 +14,7 @@ VARIABLE=VALOR patan-run [args...]
 ## Modificación permanente
 Modifica en el fichero de configuración del shell (en `bash` es `~/.bashrc`) la línea mostrada abajo; añade la variable que quieras modificar después del `=`.
 ```
-alias 'patan-run=VARIABLE=VALOR ...'
+alias patan-run=VARIABLE=VALOR\ ...
 ```
 
 # Modificaciones disponibles
