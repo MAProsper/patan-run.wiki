@@ -1,6 +1,6 @@
 Un subcomando es un añadido de código al final del ya existente en la herramienta. Los subcomandos se dividen en dos partes. Se mostrará un implementación del subcomando `mpi` como ejemplo ilustrativo.
 
-Todas las secciones siempre han de empezar por la siguiente línea:
+Todas secciones siempre han de empezar por la siguiente línea:
 ```bash
 #!/parte/subcomando
 ```
