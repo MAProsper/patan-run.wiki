@@ -10,6 +10,16 @@ Características notables:
 - Transferencia diferencial de proyectos, debido al historial.
 - Soporte de opciones avanzadas mediante variables de entorno.
 
+# Versión 6.1.0
+Características notables:
+- Renombrado el subcomando `shell` a `ssh`.
+- Añadido el subcomando `version` para ver informacion sobre la herramienta.
+
+# Versión 6.2.0
+- Simplificación de código.
+- Mejorado el soporte para MacOS.
+- Simplificación y minificación de código de instalación.
+
 # Versión 7.0.0
 Características notables:
 - Soporte para proyectos **OMP** mono-fichero.
