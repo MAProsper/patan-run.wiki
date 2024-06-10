@@ -91,3 +91,18 @@ Proyecto/
 ```
 patan-run cuda rutaRelativa argumentos…
 ```
+
+## Proyectos personalizados
+2. Obtén la ruta relativa a la implementación personalizada a utilizar, en este ejemplo sería `./patan-run-custom.sh`.
+```
+Proyecto/
+├── src/
+│   └── main.cu
+├── target/
+└── patan-run-custom.sh
+```
+
+3. Ejecuta el proyecto con el siguiente comando, sustituye el subcomando y los argumentos (si hubiera) por los tuyos concretos.
+```
+SRC=./patan-run-custom.sh patan-run subcomando argumentos…
+```

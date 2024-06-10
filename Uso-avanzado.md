@@ -50,4 +50,4 @@ Directorio donde se guardan todos los datos relativos a las ejecuciones.
 ## `SRC`: Fichero de subcomandos adicionales
 Utilizado para añadir subcomandos sin modificar la herramienta.
 - Relativo a: raíz del proyecto
-- Ejemplo: `./patan-run-subcommand`
+- Ejemplo: `./patan-run-custom.sh`
