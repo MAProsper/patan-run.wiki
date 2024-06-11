@@ -102,7 +102,7 @@ Proyecto/
 └── patan-run-custom.sh
 ```
 
-3. Ejecuta el proyecto con el siguiente comando, sustituye el subcomando y los argumentos (si hubiera) por los tuyos concretos.
+3. Ejecuta el proyecto con el siguiente comando, sustituye la implementación personalizada, el subcomando y los argumentos (si hubiera) por los tuyos concretos.
 ```
 SRC=./patan-run-custom.sh patan-run subcomando argumentos…
 ```
