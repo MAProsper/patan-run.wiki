@@ -48,3 +48,8 @@ Características notables:
 - Eliminado el subcomando `ssh` ya que es preferible una ejecución manual completa.
 - Publicado guía para ejecución de proyectos manual.
 - Publicado historial de cambios.
+
+# Version 10.0.0
+Características notables:
+- Simplificación y minificación de código.
+- Añadido el subcomando `pbs` para ejecutar tareas genéricas.
