@@ -93,16 +93,16 @@ patan-run cuda rutaRelativa argumentos…
 ```
 
 ## Proyectos personalizados
-2. Obtén la ruta relativa a la implementación personalizada a utilizar, en este ejemplo sería `./patan-run-custom.sh`.
+2. Obtén la ruta relativa a la tarea **PBS** a ejecutar, en este ejemplo sería `./job.pbs`.
 ```
 Proyecto/
 ├── src/
 │   └── main.cu
 ├── target/
-└── patan-run-custom.sh
+└── job.pbs
 ```
 
-3. Ejecuta el proyecto con el siguiente comando, sustituye la implementación personalizada, el subcomando y los argumentos (si hubiera) por los tuyos concretos.
+3. Ejecuta el proyecto con el siguiente comando, sustituye la ruta relativa y los argumentos (si hubiera) por los tuyos concretos.
 ```
-SRC=./patan-run-custom.sh patan-run subcomando argumentos…
+patan-run pbs rutaRelativa argumentos…
 ```

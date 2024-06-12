@@ -46,8 +46,3 @@ Utilizado durante la instalación y la desinstalación.
 Directorio donde se guardan todos los datos relativos a las ejecuciones.
 - Relativo a: directorio personal remoto
 - Por defecto: `~/.local/state/patan-run`
-
-## `SRC`: Fichero de subcomandos adicionales
-Utilizado para añadir subcomandos sin modificar la herramienta.
-- Relativo a: raíz del proyecto
-- Ejemplo: `./patan-run-custom.sh`

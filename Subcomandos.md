@@ -1,23 +1,21 @@
-Un subcomando es un añadido de código al final del ya existente en la herramienta. Los subcomandos se dividen en dos partes. Se mostrará un implementación del subcomando `mpi` como ejemplo ilustrativo.
+Un subcomando es un añadido de código al final del ya existente en la herramienta. Los subcomandos se componen de dos secciones, se mostrará una implementación del subcomando `mpi` como ejemplo ilustrativo.
 
-Todas secciones siempre han de empezar por la siguiente línea:
+Las secciones siempre han de empezar por la siguiente línea:
 ```bash
-#!/parte/subcomando
+#!/seccion/subcomando
 ```
 
-Durante todas las secciones siempre se cumplira y ha de mantener lo siguiente:
+Durante las secciones siempre se cumplirá y ha de mantener lo siguiente:
 - Directorio de trabajo actual: raíz del proyecto
 - Argumentos del ejecutable: pasados por el usuario
 - Comandos de información: `info` y `err` (termina la ejecución)
 - Variable `TMP`: directorio temporal de ejecución
 
-# Especificación de secciones
-## `usr`: Verificación y ajustes de tarea
+# Especificación
+## `usr`: Verificación
 Primero se define la ayuda del usuario en caso de sintaxis incorrecta. Cada una de las líneas en este bloque siempre ha de comenzar por una almohadilla seguida de un espacio. La primera es la sintaxis esperada y las siguientes, indentadas con un tabulador, son la especificación del argumento; estas últimas líneas suelen ser el nombre, un ejemplo y su descripción separados por tabuladores.
 
 Después se define el código para verificar esta sintaxis. La primera línea es la verificación del número de argumentos; si no se cumple, se debe ejecutar el comando `man` para mostrar el bloque anterior. Las siguientes líneas verifican cada argumento; si no se cumple alguno, se debe ejecutar el comando `err` dando una explicación.
-
-Finalmente se define las opciones que se usarán para el comando `qsub` mediante el comando `job`; si no se quiere ninguna, se debe ejecutar sin argumentos.
 ```bash
 #!/usr/mpi
 # main nodes [args...]
@@ -27,12 +25,15 @@ Finalmente se define las opciones que se usarán para el comando `qsub` mediante
 [ $# -ge 4 ]		|| man
 [ -f "$3" ]		|| err 'main file not found'
 [[ "$4" =~ ^[0-9]+$ ]]	|| err 'nodes must be positive integer'
-job -q 'bi' -l "nodes=$4:ppn=4"
 ```
 
-## `job`: Tarea PBS a ejecutar en el servidor
+## `job`: Tarea PBS
+Primero se definen los ajustes PBS de la tarea, estos son evaluados por el interprete así que permiten substituciones, a diferencia de `qsub` que los interpreta literalmente.
+
+Después se define el código de la tarea a ejecutar.
 ```bash
 #!/job/mpi
+#PBS -q bi -l nodes=$4:ppn=4
 EXE="$TMP/exe"; NODE="$TMP/node"
 uniq "$PBS_NODEFILE" >"$NODE"; mpicc "$3" -o "$EXE"
 mpirun -np "$4" -machinefile "$NODE" "$EXE" "${@:5}"
