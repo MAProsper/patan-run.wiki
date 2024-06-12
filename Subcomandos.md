@@ -28,7 +28,7 @@ Después se define el código para verificar esta sintaxis. La primera línea es
 ```
 
 ## `job`: Tarea PBS
-Primero se definen los ajustes **PBS** de la tarea. Cada una de las líneas en este bloque siempre ha de comenzar por una almohadilla seguida de `PBS` y un espacio. Los ajustes son evaluados por un interprete, así que permiten substituciones de variables a diferencia de `qsub` que los interpreta literalmente.
+Primero se definen los ajustes **PBS** de la tarea. Cada una de las líneas en este bloque siempre ha de comenzar por una almohadilla seguida de `PBS` y un espacio. Los ajustes son evaluados por un interprete, así que permiten substituciones de variables, a diferencia de `qsub` que los interpreta literalmente.
 
 Después se define el código a ejecutar durante la tarea.
 ```bash
