@@ -97,7 +97,6 @@ patan-run cuda rutaRelativa argumentos…
 ```
 Proyecto/
 ├── src/
-│   └── main.cu
 ├── target/
 └── job.pbs
 ```
